@@ -1,1 +1,1 @@
-not completable, technical trouble
+not completable right now, technical trouble
