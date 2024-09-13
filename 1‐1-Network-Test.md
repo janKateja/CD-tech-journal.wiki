@@ -16,7 +16,7 @@ pinging default gateway is not allowed from my personal device :(
 
 could ping google (what kind of world would it be if google wasn't happy to respond to any attention)
 
-traceroute!! new tool!! time to play! <tracert>
+traceroute!! new tool!! time to play! < tracert >
 
 looks like it's twelve hops to google?
 
